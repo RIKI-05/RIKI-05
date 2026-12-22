@@ -1,13 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0,1d4d2e,16a34a&height=200&section=header&text=Rishika%20Garg&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%7C%20Distributed%20Systems%20%7C%20Java%20%26%20Kotlin&descAlignY=60&descSize=16&descColor=bbf7d0" alt="Rishika Garg" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0,1d4d2e,16a34a&height=230&section=header&text=Rishika%20Garg&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Backend%20Engineer%20%7C%20Distributed%20Systems%20%7C%20Java%20and%20Kotlin&descAlignY=58&descSize=17&descColor=bbf7d0" alt="Rishika Garg" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=16A34A&center=true&vCenter=true&width=720&lines=Backend+engineer+%7C+Java+%C2%B7+Kotlin+%C2%B7+Spring+Boot;Event-driven+batch+systems+with+Kafka+and+MongoDB;REST+and+async+APIs+for+core+banking;Spec-driven%2C+AI-assisted+development)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=16A34A&center=true&vCenter=true&width=700&height=45&lines=Hi+%F0%9F%91%8B+I'm+Rishika;Backend+Engineer+%40+SBS+%F0%9F%8F%A6;Java+%C2%B7+Kotlin+%C2%B7+Spring+Boot+%E2%98%95;Kafka+%C2%B7+MongoDB+%C2%B7+Kubernetes+%E2%98%B8%EF%B8%8F;Event-driven+batch+systems+%E2%9A%99%EF%B8%8F;REST+and+async+APIs+for+core+banking+%F0%9F%92%B3;Spec-driven%2C+AI-assisted+development+%F0%9F%A4%96" alt="Typing animation" />
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1d4d2e?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishika-garg05)
 [![LeetCode](https://img.shields.io/badge/LeetCode-1d4d2e?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/riki05/)
 [![Email](https://img.shields.io/badge/Email-1d4d2e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gargrishika50@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume_(PDF)-16a34a?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/RIKI-05/RIKI-05/blob/main/resume/Rishika_SDE-2.pdf)
+[![Resume](https://img.shields.io/badge/%F0%9F%93%84_Resume_(PDF)-16a34a?style=for-the-badge)](https://github.com/RIKI-05/RIKI-05/blob/main/resume/Rishika_SDE-2.pdf)
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=java,kotlin,spring,kafka,mongodb,postgres,redis,docker,kubernetes,aws,gitlab,jenkins,python&perline=13" alt="Tech stack icons" />
 
 </div>
 
@@ -132,6 +138,6 @@ B.Tech in Computer Science and Engineering, Dr. A.P.J. Abdul Kalam Technical Uni
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/RIKI-05/RIKI-05/output/github-contribution-grid-snake.svg" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0,1d4d2e,16a34a&height=100&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0,1d4d2e,16a34a&height=120&section=footer&animation=twinkling&text=Thanks%20for%20visiting&fontSize=20&fontColor=ffffff&fontAlignY=65" alt="" />
 
 </div>
