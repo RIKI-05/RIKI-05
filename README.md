@@ -1,370 +1,137 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0,16a34a,15803d&height=220&section=header&text=Rishika%20Garg&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Development%20Engineer%20%7C%20Cloud-Native%20FinTech%20%7C%20AI-Driven%20Dev&descAlignY=58&descSize=15&descColor=bbf7d0" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0,1d4d2e,16a34a&height=200&section=header&text=Rishika%20Garg&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%7C%20Distributed%20Systems%20%7C%20Java%20%26%20Kotlin&descAlignY=60&descSize=16&descColor=bbf7d0" alt="Rishika Garg" />
 
-<br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=16A34A&center=true&vCenter=true&width=720&lines=Backend+engineer+%7C+Java+%C2%B7+Kotlin+%C2%B7+Spring+Boot;Event-driven+batch+systems+with+Kafka+and+MongoDB;REST+and+async+APIs+for+core+banking;Spec-driven%2C+AI-assisted+development)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=16A34A&center=true&vCenter=true&width=700&lines=SDE+%7C+Java+%C2%B7+Spring+Boot+%C2%B7+Kafka+%C2%B7+Kubernetes+%C2%B7+Docker;Cloud-Native+Backend+Engineer+%7C+BFSI+FinTech+Systems;Sole+Developer+on+2+Live+Production+Tools+%40+SBS;30%25+Batch+Throughput+Boost+%7C+Millions+of+Records%2FRun;AI-Driven+Dev+%7C+Kiro+POC+Evaluator+%7C+Prompt+Engineer;700%2B+DSA+Problems+Solved+%7C+Active+NeetCode+Journey)](https://git.io/typing-svg)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishika-garg05)
-[![LeetCode](https://img.shields.io/badge/LeetCode_700%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/riki05/)
-[![CodeChef](https://img.shields.io/badge/CodeChef_4★-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/riki_rocks)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gargrishika50@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RIKI-05)
-
-<br/>
-
-<!-- Animated Resume CTA -->
-<a href="https://drive.google.com/file/d/1lyoXrbwLTESTtxiusMUXqwocT66uQVRd/view?usp=drive_link" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1800&color=FFFFFF&background=16A34A&center=true&vCenter=true&width=300&height=46&lines=📄+View+My+Resume;☁️+Open+on+Google+Drive;SDE+%7C+2.5%2B+yrs+%7C+FinTech+%7C+Java" alt="Click to view Rishika's Resume" />
-</a>
-
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=RIKI-05&style=for-the-badge&color=16a34a&label=PROFILE+VIEWS)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1d4d2e?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishika-garg05)
+[![LeetCode](https://img.shields.io/badge/LeetCode-1d4d2e?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/riki05/)
+[![Email](https://img.shields.io/badge/Email-1d4d2e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gargrishika50@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume_(PDF)-16a34a?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/RIKI-05/RIKI-05/blob/main/resume/Rishika_SDE-2.pdf)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## About
 
-```java
-public class RishikaGarg extends SoftwareDevelopmentEngineer {
+Backend engineer at **SBS (formerly Sopra Banking Software)**, Delhi/NCR, with 3+ years of experience building event-driven, distributed batch systems and REST and async APIs for core banking. Currently an SDE-2.
 
-    final String company      = "SBS — formerly Sopra Banking Software, Delhi/NCR";
-    final String domain       = "Cloud-Native FinTech | BFSI Systems | Batch Processing";
-    final String ownership    = "Sole Developer on 2 live production tools (GIT & DAT)";
-    final String stack        = "Java · Kotlin · Spring Boot · Kafka · Kubernetes · Docker";
-    final String impact       = "30% throughput boost | 50% fewer incidents | Millions of records/run";
-    final String aiWork       = "LLM prompt engineering | Automated test gen | Kiro POC evaluator";
-    final String dsaProgress  = "700+ problems solved | NeetCode roadmap | RishikaSolvesDSA repo";
-    final int    awards       = 5; // Spot ×3 + Dhyanchand + Kalam Award
-    final boolean openToWork  = true;
-
-    String[] hackathonWins = {
-        "1st Prize — Code for Her Hackathon (200+ teams)",
-        "Top 10   — Hack-O-Uplift Hackathon  (150+ teams)"
-    };
-
-    void motto() {
-        System.out.println("Build it. Own it. Ship it. Harden it. 🚀");
-    }
-}
-```
+- Tech owner of a batch ingestion service built on S3, an outbox-based Kafka flow and MongoDB, used by 15+ components.
+- Sole developer of a GDPR and PCI-DSS data anonymization tool adopted by 12+ teams.
+- Day to day: Java, Kotlin, Spring Boot, Kafka, MongoDB, PostgreSQL, Kubernetes.
+- Practitioner of spec-driven, AI-assisted development with Kiro and GitHub Copilot.
 
 ---
 
-## 📈 By The Numbers
+## Work at SBS
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&pause=3000&color=16A34A&center=true&vCenter=true&width=850&height=30&lines=⚡+30%25+throughput+boost+·+🛡️+50%25+fewer+incidents+·+📦+Millions+of+records%2Frun+·+🏅+5+awards+·+💻+700%2B+DSA+solved" alt="metrics ticker" />
-
-</div>
-
-<div align="center">
-
-| ⚡ Throughput Boost | 🛡️ Incidents Cut | 📦 Scale | 🏅 Awards | 💻 DSA Solved | 📅 Experience |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| **~30%** | **50%** | **Millions/run** | **5** | **700+** | **2.5+ yrs** |
-
-</div>
+| Area | What I built |
+|:--|:--|
+| **Generic Ingestion Tool** | Kotlin and Spring Boot batch service that streams large data files from S3 and publishes them to Kafka through the outbox pattern. Includes per-chunk MongoDB transactions, resume from the last committed line, delayed retries, an error threshold and chunked, retried S3 reads. |
+| **Data Anonymization Tool** | GDPR and PCI-DSS anonymization of sensitive data with in-place queries on MongoDB and PostgreSQL. Uses a custom SHA-256-based scheme seeded from the Kubernetes namespace. |
+| **Customer Referential Data** | REST and async APIs exposing customer data to downstream services, automated release health checks, and a shared token service that replaced duplicate per-team deployments. |
+| **AI-assisted engineering** | LLM prompt library for log analysis and test generation. Delivered a GDPR dormant-account detection batch job in an organization-wide spec-driven development pilot. |
 
 ---
 
-## 🏗️ What I Build at Work — SBS (formerly Sopra Banking Software)
+## Featured Project
 
-> `Aug 2023 – Present` · Software Development Engineer – I · Delhi/NCR · BFSI FinTech Product Company
+### [log-insight-assistant](https://github.com/RIKI-05/log-insight-assistant)
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+A Python and FastAPI service that answers plain-language questions about application logs. It splits logs into overlapping line ranges, retrieves the relevant ones with a TF-IDF index, and asks an LLM to answer using only those excerpts, citing line ranges. If nothing relevant is found, it says so instead of guessing. The LLM provider is configurable (Anthropic, Ollama or Kiro CLI).
 
-### ⚙️ Generic Injection Tool (GIT)
-**Cloud-Native Batch Ingestion · Sole Developer · ~1.5 yrs**
-
-- 🚀 **~30% throughput improvement** — MongoDB bulk ops, compound index tuning & pipeline restructuring
-- 🔴 Processing **millions of records/run** for banking client onboarding
-- 🛡️ **Fault-tolerant S3 batch reporting** — guaranteed uploads even with millions of failed records, zero outages
-- 🔬 Deep **VisualVM profiling** — resolved GC pressure, memory leaks & throughput bottlenecks in prod
-- 🧩 Built **Kotlin + Spring Boot microservice** from scratch with deployable bundle
-- 🔧 Maintained **Bash automation tool** (MongoDB + Trino) for post-migration consistency validation
-- 🤖 **Drove team-wide AI adoption** — reusable LLM prompts for log/error analysis + automated e2e test generation
-- 📦 Delivered multiple **end-to-end production releases** covering dev → debug → perf → harden
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 Data Anonymization Tool (DAT)
-**Regulatory Compliance · Sole Developer · Ongoing**
-
-- 🏦 Building a **data anonymization platform** for sensitive banking data
-- ⚖️ Designing strategies balancing **regulatory compliance, data integrity & query performance** at scale
-- 🌐 Supporting compliance across multiple client environments
+![Python](https://img.shields.io/badge/Python-1d4d2e?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1d4d2e?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1d4d2e?style=flat-square&logo=docker&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-1d4d2e?style=flat-square&logo=pytest&logoColor=white)
 
 ---
 
-### 🤖 Kiro AI POC — Spec-Driven Dev
-**Selected Participant · Org-wide · Ongoing**
+## Repositories by Topic
 
-- 🎯 **One of few engineers selected** for formal 15-day org-wide POC on Kiro
-- 📊 Evaluating spec-first methodology impact on **velocity, quality & role evolution**
-- 🧠 Producing structured findings on **AI-human collaboration patterns**
+GitHub has no folders, so this is the index.
 
----
+### AI and Machine Learning
 
-### 🏛️ Customer Referential Data (CRD)
-**Core Banking APIs · 15-member team · On-availability · ~1 yr**
+| Repository | About |
+|:--|:--|
+| [log-insight-assistant](https://github.com/RIKI-05/log-insight-assistant) | Question answering over application logs |
+| [VIRTUAL-ASSISTANT](https://github.com/RIKI-05/VIRTUAL-ASSISTANT) | Voice-driven virtual assistant in Python |
+| [Practicing-ML](https://github.com/RIKI-05/Practicing-ML) | Collection of small machine learning projects |
+| [Sign-Language-Recognition-using-CNN](https://github.com/RIKI-05/Sign-Language-Recognition-using-CNN) | Sign language classification with a CNN |
+| [Pneumonia-detection-through-chest-x-ray](https://github.com/RIKI-05/Pneumonia-detection-through-chest-x-ray) | Chest X-ray classification |
+| [Chatbot-using-NLTK-in-Python](https://github.com/RIKI-05/Chatbot-using-NLTK-in-Python) | Rule-based chatbot with NLTK |
+| [Build-a-ML-Workflow-For-Scones-Unlimited-On-Amazon-SageMaker](https://github.com/RIKI-05/Build-a-ML-Workflow-For-Scones-Unlimited-On-Amazon-SageMaker) | Image classification workflow on Amazon SageMaker |
+| [Predict-Bike-Sharing-Demand-](https://github.com/RIKI-05/Predict-Bike-Sharing-Demand-) | Demand prediction with AutoGluon |
 
-- ⚡ Built **high-throughput RESTful & async APIs** for core onboarding workflows
-- 🩺 **Automated release health-checks** → cut post-deployment incidents by **50%**
-- 🔄 **Token Service migration** to centralized namespace — eliminated redundant cloud environments
-- 🧹 Resolved architectural gaps & drove **technical debt reduction**
+### Web
 
-</td>
-</tr>
-</table>
+| Repository | About |
+|:--|:--|
+| [RIKI-05.github.io](https://github.com/RIKI-05/RIKI-05.github.io) | Portfolio website |
+| [Sahara.github.io](https://github.com/RIKI-05/Sahara.github.io) | Responsive front end for an emotional support platform (Hack-O-Uplift, Top 10) |
+| [Chat-For-Her](https://github.com/RIKI-05/Chat-For-Her) | Chat platform for women's safety (Code for Her Hackathon, 1st Prize) |
+| [JavaScript-BasicProjects](https://github.com/RIKI-05/JavaScript-BasicProjects) | Small JavaScript exercises |
+| [login-form](https://github.com/RIKI-05/login-form) · [Donation-site](https://github.com/RIKI-05/Donation-site) | Early HTML and CSS projects |
 
----
+### Problem Solving
 
-## 🧠 RishikaSolvesDSA — Active NeetCode Journey
+| Repository | About |
+|:--|:--|
+| [RishikaSolvesDSA](https://github.com/RIKI-05/RishikaSolvesDSA) | Data structures and algorithms solutions in C++ |
+| [75DaysChallengeWithTM](https://github.com/RIKI-05/75DaysChallengeWithTM) | 75-day coding challenge |
 
-<div align="center">
-
-[![RishikaSolvesDSA](https://github-readme-stats.vercel.app/api/pin/?username=RIKI-05&repo=RishikaSolvesDSA&theme=chartreuse-dark&border_color=16a34a&title_color=16a34a&icon_color=16a34a)](https://github.com/RIKI-05/RishikaSolvesDSA)
-
-</div>
-
-Solving the **NeetCode roadmap** systematically — solutions organized by pattern with complexity notes.
-
-<div align="center">
-
-| Pattern | Progress | Pattern | Progress |
-|---|---|---|---|
-| Arrays & Hashing | ✅ Complete | Linked Lists | 🔜 Next |
-| Two Pointers | ✅ Complete | Trees & Graphs | 🔜 Next |
-| Sliding Window | 🔄 Active | Dynamic Programming | 🔜 Next |
-| Binary Search | 🔄 Active | Heaps & Priority Queues | 🔜 Next |
-| Stack | 🔄 Active | Backtracking | 🔜 Next |
-
-</div>
-
-> 📊 **700+ problems solved** across LeetCode · CodeChef (4★) · HackerRank · GeeksforGeeks
+Forked repositories are bookmarks from hackathons and learning events, not my own work.
 
 ---
 
-## 🛠️ Full Tech Stack
+## Skills
 
-### 💻 Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-1d4d2e?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-1d4d2e?style=for-the-badge&logo=kotlin&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-1d4d2e?style=for-the-badge&logo=springboot&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-1d4d2e?style=for-the-badge&logo=apachekafka&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-1d4d2e?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1d4d2e?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-1d4d2e?style=for-the-badge&logo=redis&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_S3-1d4d2e?style=for-the-badge&logo=amazons3&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1d4d2e?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-1d4d2e?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI/CD-1d4d2e?style=for-the-badge&logo=gitlab&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-1d4d2e?style=for-the-badge&logo=jenkins&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1d4d2e?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1d4d2e?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-1d4d2e?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-### 🧩 Frameworks & Libraries
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Batch](https://img.shields.io/badge/Spring_Batch-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![WebFlux](https://img.shields.io/badge/Reactive_WebFlux-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Jakarta EE](https://img.shields.io/badge/Jakarta_EE-E11F21?style=for-the-badge&logo=jakartaee&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-
-### ☁️ Cloud & DevOps
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS_S3-232F3E?style=for-the-badge&logo=amazons3&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### 🗄️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Trino](https://img.shields.io/badge/Trino-DD00A1?style=for-the-badge&logo=trino&logoColor=white)
-
-### 🔧 Developer Tools
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
-![Dynatrace](https://img.shields.io/badge/Dynatrace-1496FF?style=for-the-badge&logo=dynatrace&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
-
-### 🤖 AI Tooling *(active practitioner)*
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=github&logoColor=white)
-![OpenAI](https://img.shields.io/badge/LLM_Prompt_Engineering-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Kiro](https://img.shields.io/badge/Kiro_Spec--Driven_AI-16a34a?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-
-### 📐 Practices
-![Microservices](https://img.shields.io/badge/Microservices-16a34a?style=for-the-badge&logoColor=white)
-![TDD](https://img.shields.io/badge/TDD-15803d?style=for-the-badge&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-16a34a?style=for-the-badge&logo=githubactions&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile_Scrum_%26_Kanban-15803d?style=for-the-badge&logoColor=white)
-![Performance Engineering](https://img.shields.io/badge/Performance_Engineering-16a34a?style=for-the-badge&logoColor=white)
-![Design Patterns](https://img.shields.io/badge/Design_Patterns_%26_OOP-15803d?style=for-the-badge&logoColor=white)
+**Testing and performance:** JUnit, Mockito, k6, JVM profiling, Dynatrace, Grafana.
+**AI coding tools:** Kiro, GitHub Copilot.
 
 ---
 
-## 🚀 Projects
+## Recognition
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### 💬 Chat For Her
-**Women's Safety Real-Time Chat App**
-
-> 🥇 **1st Prize** — Code for Her Hackathon · 200+ teams · Best Hack Category
-
-Built a real-time web chat application focused on women's safety — live messaging, anonymized user flows, and emergency alert features.
-
-**Stack:** JavaScript · Node.js · HTML/CSS · WebSockets
-
-[![View Repo](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RIKI-05)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌿 Sahara
-**Emotional Support Platform**
-
-> 🏆 **Top 10** — Hack-O-Uplift Hackathon · 150+ teams
-
-Mental health platform with anonymous chat, emotional resource curation, and safe community features for distress support.
-
-**Stack:** JavaScript · Node.js · HTML/CSS
-
-[![View Repo](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RIKI-05)
-
-</td>
-</tr>
-</table>
+- Three company-wide Spot Awards
+- Company-wide Dhyanchand Award and Kalam Award
+- 1st Prize, Code for Her Hackathon (200+ teams)
+- Top 10, Hack-O-Uplift (150+ teams)
 
 ---
 
-## 🏆 Achievements & Recognition
+## Education
 
-<div align="center">
-
-| 🎖️ | Award | Context |
-|---|---|---|
-| 🏅 | **Spot Award ×3** | Company-wide recognition for exceptional delivery & ownership quality |
-| 🏅 | **Dhyanchand Award** | Excellence in engineering quality and consistency |
-| 🏅 | **Kalam Award** | Outstanding contribution to product, team & domain |
-| 🥇 | **1st Prize — Code for Her Hackathon** | "Chat for Her" — Women's safety app · Best Hack · 200+ teams |
-| 🏆 | **Top 10 — Hack-O-Uplift Hackathon** | "Sahara" emotional support platform · 150+ teams |
-| 💻 | **700+ DSA Problems** | LeetCode · CodeChef (4★) · HackerRank · GeeksforGeeks |
-
-</div>
+B.Tech in Computer Science and Engineering, Dr. A.P.J. Abdul Kalam Technical University, 2019 to 2023.
 
 ---
-
-## 🎓 Education
-
-| Degree | Institution | Score | Year |
-|---|---|---|---|
-| 🎓 B.Tech — Computer Science & Engineering | Abdul Kalam Technical University (AKTU) | **89%** | 2019–2023 |
-| 📚 Intermediate (PCME) | Modern School | **94%** | 2017–2018 |
-
----
-
-## 🐍 Contribution Snake
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RIKI-05/RIKI-05/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RIKI-05/RIKI-05/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/RIKI-05/RIKI-05/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/RIKI-05/RIKI-05/output/github-contribution-grid-snake.svg" />
 </picture>
 
-> 💡 To enable the snake, add a GitHub Actions workflow — see setup instructions below ↓
-
-</div>
-
----
-
-## 🔥 Currently Working On
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1500&color=16A34A&center=true&vCenter=true&multiline=true&width=700&height=100&lines=🏗️+Building+DAT+—+Data+Anonymization+Tool+%40+SBS;🤖+Evaluating+Kiro+AI+in+org-wide+Spec-Driven+Dev+POC;🧠+Solving+NeetCode+roadmap+daily+%7C+Targeting+SDE-2+switch;📝+Writing+about+AI-driven+dev+on+LinkedIn" alt="Currently working on" />
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=RIKI-05&show_icons=true&theme=chartreuse-dark&border_color=16a34a&include_all_commits=true&count_private=true&hide_border=false" height="170"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RIKI-05&layout=compact&theme=chartreuse-dark&border_color=16a34a&langs_count=8" height="170"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=RIKI-05&theme=chartreuse-dark&border=16a34a&ring=16a34a&fire=15803d&currStreakLabel=16a34a)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RIKI-05&theme=react&bg_color=0d1117&color=16a34a&line=16a34a&point=bbf7d0&area=true&hide_border=false&border_color=16a34a" />
-
-</div>
-
----
-
-## 📄 Resume
-
-<div align="center">
-
-<a href="https://drive.google.com/file/d/1lyoXrbwLTESTtxiusMUXqwocT66uQVRd/view?usp=drive_link" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&pause=1600&color=FFFFFF&background=16A34A00&center=true&vCenter=true&width=600&height=50&lines=📄+View+Full+Resume+→;☁️+Hosted+on+Google+Drive;Java+·+Spring+Boot+·+Kafka+·+Kubernetes+·+Docker;2.5%2B+yrs+%7C+Cloud-Native+FinTech+%7C+BFSI+%7C+Delhi%2FNCR" alt="Resume animated" />
-</a>
-
-<br/>
-
-[![📄 Open Resume](https://img.shields.io/badge/📄_Open_My_Resume-16a34a?style=for-the-badge&logoColor=white)](https://drive.google.com/file/d/1lyoXrbwLTESTtxiusMUXqwocT66uQVRd/view?usp=drive_link)
-[![💼 Hire Me](https://img.shields.io/badge/💼_Open_to_Opportunities-15803d?style=for-the-badge&logoColor=white)](mailto:gargrishika50@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 My Engineering Philosophy
-
-*"Own the full lifecycle. Ship with confidence. Harden relentlessly."*
-
-*"AI is a multiplier — learn to wield it, not fear it."*
-
-<br/>
-
-**Currently:** Building production FinTech systems · Solving DSA daily · Preparing for next chapter 🚀
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0,16a34a,15803d&height=120&section=footer&text=Let's+Connect+%26+Build+Together&fontSize=18&fontColor=ffffff&fontAlignY=65" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0,1d4d2e,16a34a&height=100&section=footer" alt="" />
 
 </div>
